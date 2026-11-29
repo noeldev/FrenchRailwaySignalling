@@ -2,7 +2,7 @@
 <presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0"
     author="Noël Danjou"
 	icon="icons/SNCF_logo.png"
-    version="1.45_2026-11-26"
+    version="1.46_2026-11-29"
     description="Presets for French railway signalling"
     fr.description="Préréglages pour la signalisation ferroviaire en France"
     shortdescription="French Railway Signalling"
@@ -887,6 +887,392 @@
 			fr.text="Libellé de la plaque" />
 	</chunk>
 
+	<!-- Aspects of the light signal heads, by head drawing (A, C, F, H) and
+	     aspect, referenced by the aspect lists of the head type items -->
+	<chunk id="aspects_A_Cv">
+		<list_entry
+			value="FR:Cv"
+			display_value="Cv"
+			short_description="Shunt stop"
+			fr.short_description="Carré violet"
+			icon="icons/signals/A-Cv.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_A_S">
+		<list_entry
+			value="FR:S"
+			display_value="S"
+			short_description="Stop and proceed aspect"
+			fr.short_description="Sémaphore"
+			icon="icons/signals/A-S.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(S)"
+			display_value="(S)"
+			short_description="Flashing red light"
+			fr.short_description="Feu rouge clignotant"
+			icon="icons/signals/A-S.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_A_M">
+		<list_entry
+			value="FR:M"
+			display_value="M"
+			short_description="Shunting aspect"
+			fr.short_description="Feu blanc"
+			icon="icons/signals/A-M.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(M)"
+			display_value="(M)"
+			short_description="Flashing white light"
+			fr.short_description="Feu blanc clignotant"
+			icon="icons/signals/A-M.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_A_A">
+		<list_entry
+			value="FR:A"
+			display_value="A"
+			short_description="Caution aspect"
+			fr.short_description="Avertissement"
+			icon="icons/signals/A-A.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(A)"
+			display_value="(A)"
+			short_description="Advance caution aspect"
+			fr.short_description="Feu jaune clignotant"
+			icon="icons/signals/A-A.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_A_VL">
+		<list_entry
+			value="FR:VL"
+			display_value="VL"
+			short_description="Clear aspect"
+			fr.short_description="Feu vert"
+			icon="icons/signals/A-VL.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(VL)"
+			display_value="(VL)"
+			short_description="Flashing green light"
+			fr.short_description="Feu vert clignotant"
+			icon="icons/signals/A-VL.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_C_C">
+		<list_entry
+			value="FR:C"
+			display_value="C"
+			short_description="Stop aspect"
+			fr.short_description="Carré"
+			icon="icons/signals/C-C.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_C_Cv">
+		<list_entry
+			value="FR:Cv"
+			display_value="Cv"
+			short_description="Shunt stop"
+			fr.short_description="Carré violet"
+			icon="icons/signals/C-Cv.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_C_S">
+		<list_entry
+			value="FR:S"
+			display_value="S"
+			short_description="Stop and proceed aspect"
+			fr.short_description="Sémaphore"
+			icon="icons/signals/C-S.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(S)"
+			display_value="(S)"
+			short_description="Flashing red light"
+			fr.short_description="Feu rouge clignotant"
+			icon="icons/signals/C-S.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_C_M">
+		<list_entry
+			value="FR:M"
+			display_value="M"
+			short_description="Shunting aspect"
+			fr.short_description="Feu blanc"
+			icon="icons/signals/C-M.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(M)"
+			display_value="(M)"
+			short_description="Flashing white light"
+			fr.short_description="Feu blanc clignotant"
+			icon="icons/signals/C-M.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_C_A">
+		<list_entry
+			value="FR:A"
+			display_value="A"
+			short_description="Caution aspect"
+			fr.short_description="Avertissement"
+			icon="icons/signals/C-A.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(A)"
+			display_value="(A)"
+			short_description="Advance caution aspect"
+			fr.short_description="Feu jaune clignotant"
+			icon="icons/signals/C-A.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_C_VL">
+		<list_entry
+			value="FR:VL"
+			display_value="VL"
+			short_description="Clear aspect"
+			fr.short_description="Feu vert"
+			icon="icons/signals/C-VL.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(VL)"
+			display_value="(VL)"
+			short_description="Flashing green light"
+			fr.short_description="Feu vert clignotant"
+			icon="icons/signals/C-VL.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_F_C">
+		<list_entry
+			value="FR:C"
+			display_value="C"
+			short_description="Stop aspect"
+			fr.short_description="Carré"
+			icon="icons/signals/F-C.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_F_Cv">
+		<list_entry
+			value="FR:Cv"
+			display_value="Cv"
+			short_description="Shunt stop"
+			fr.short_description="Carré violet"
+			icon="icons/signals/F-Cv.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_F_S">
+		<list_entry
+			value="FR:S"
+			display_value="S"
+			short_description="Stop and proceed aspect"
+			fr.short_description="Sémaphore"
+			icon="icons/signals/F-S.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(S)"
+			display_value="(S)"
+			short_description="Flashing red light"
+			fr.short_description="Feu rouge clignotant"
+			icon="icons/signals/F-S.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_F_M">
+		<list_entry
+			value="FR:M"
+			display_value="M"
+			short_description="Shunting aspect"
+			fr.short_description="Feu blanc"
+			icon="icons/signals/F-M.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(M)"
+			display_value="(M)"
+			short_description="Flashing white light"
+			fr.short_description="Feu blanc clignotant"
+			icon="icons/signals/F-M.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_F_A">
+		<list_entry
+			value="FR:A"
+			display_value="A"
+			short_description="Caution aspect"
+			fr.short_description="Avertissement"
+			icon="icons/signals/F-A.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(A)"
+			display_value="(A)"
+			short_description="Advance caution aspect"
+			fr.short_description="Feu jaune clignotant"
+			icon="icons/signals/F-A.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_F_R">
+		<list_entry
+			value="FR:R"
+			display_value="R"
+			short_description="30 km/h speed restriction"
+			fr.short_description="Ralentissement 30"
+			icon="icons/signals/F-R.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(R)"
+			display_value="(R)"
+			short_description="60 km/h speed restriction"
+			fr.short_description="Ralentissement 60"
+			icon="icons/signals/F-R.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(R)+(A)"
+			display_value="(R)+(A)"
+			short_description="60 km/h speed restriction and advance caution aspect"
+			fr.short_description="Ralentissement 60 et feu jaune clignotant"
+			icon="icons/signals/F-R-A.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_F_VL">
+		<list_entry
+			value="FR:VL"
+			display_value="VL"
+			short_description="Clear aspect"
+			fr.short_description="Feu vert"
+			icon="icons/signals/F-VL.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(VL)"
+			display_value="(VL)"
+			short_description="Flashing green light"
+			fr.short_description="Feu vert clignotant"
+			icon="icons/signals/F-VL.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_C">
+		<list_entry
+			value="FR:C"
+			display_value="C"
+			short_description="Stop aspect"
+			fr.short_description="Carré"
+			icon="icons/signals/H-C.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_Cv">
+		<list_entry
+			value="FR:Cv"
+			display_value="Cv"
+			short_description="Shunt stop"
+			fr.short_description="Carré violet"
+			icon="icons/signals/H-Cv.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_S">
+		<list_entry
+			value="FR:S"
+			display_value="S"
+			short_description="Stop and proceed aspect"
+			fr.short_description="Sémaphore"
+			icon="icons/signals/H-S.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(S)"
+			display_value="(S)"
+			short_description="Flashing red light"
+			fr.short_description="Feu rouge clignotant"
+			icon="icons/signals/H-S.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_M">
+		<list_entry
+			value="FR:M"
+			display_value="M"
+			short_description="Shunting aspect"
+			fr.short_description="Feu blanc"
+			icon="icons/signals/H-M.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(M)"
+			display_value="(M)"
+			short_description="Flashing white light"
+			fr.short_description="Feu blanc clignotant"
+			icon="icons/signals/H-M.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_RR">
+		<list_entry
+			value="FR:RR"
+			display_value="RR"
+			short_description="30 km/h speed reminder"
+			fr.short_description="Rappel 30"
+			icon="icons/signals/H-RR.svg" icon_size="24"/>
+		<list_entry
+			value="FR:RR+A"
+			display_value="RR+A"
+			short_description="30 km/h speed reminder and caution aspect"
+			fr.short_description="Rappel 30 et Avertissement"
+			icon="icons/signals/H-RR-A.svg" icon_size="24"/>
+		<list_entry
+			value="FR:RR+(A)"
+			display_value="RR+(A)"
+			short_description="30 km/h speed reminder and advance caution aspect"
+			fr.short_description="Rappel 30 et feu jaune clignotant"
+			icon="icons/signals/H-RR-A.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(RR)"
+			display_value="(RR)"
+			short_description="60 km/h speed reminder"
+			fr.short_description="Rappel 60"
+			icon="icons/signals/H-RR.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(RR)+A"
+			display_value="(RR)+A"
+			short_description="60 km/h speed reminder and caution aspect"
+			fr.short_description="Rappel 60 et Avertissement"
+			icon="icons/signals/H-RR-A.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(RR)+(A)"
+			display_value="(RR)+(A)"
+			short_description="60 km/h speed reminder and advance caution aspect"
+			fr.short_description="Rappel 60 et feu jaune clignotant"
+			icon="icons/signals/H-RR-A.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_A">
+		<list_entry
+			value="FR:A"
+			display_value="A"
+			short_description="Caution aspect"
+			fr.short_description="Avertissement"
+			icon="icons/signals/H-A.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(A)"
+			display_value="(A)"
+			short_description="Advance caution aspect"
+			fr.short_description="Feu jaune clignotant"
+			icon="icons/signals/H-A.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_R">
+		<list_entry
+			value="FR:R"
+			display_value="R"
+			short_description="30 km/h speed restriction"
+			fr.short_description="Ralentissement 30"
+			icon="icons/signals/H-R.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(R)"
+			display_value="(R)"
+			short_description="60 km/h speed restriction"
+			fr.short_description="Ralentissement 60"
+			icon="icons/signals/H-R.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(R)+(A)"
+			display_value="(R)+(A)"
+			short_description="60 km/h speed restriction and advance caution aspect"
+			fr.short_description="Ralentissement 60 et feu jaune clignotant"
+			icon="icons/signals/H-R-A.svg" icon_size="24"/>
+	</chunk>
+
+	<chunk id="aspects_H_VL">
+		<list_entry
+			value="FR:VL"
+			display_value="VL"
+			short_description="Clear aspect"
+			fr.short_description="Feu vert"
+			icon="icons/signals/H-VL.svg" icon_size="24"/>
+		<list_entry
+			value="FR:(VL)"
+			display_value="(VL)"
+			short_description="Flashing green light"
+			fr.short_description="Feu vert clignotant"
+			icon="icons/signals/H-VL.svg" icon_size="24"/>
+	</chunk>
+
 	<!-- Carré-specific tags -->
 	<chunk id="carre_tags">
 		<key key="railway:signal:main" value="FR:C" />
@@ -1190,21 +1576,51 @@
 						editable="false"
 						values_sort="false">
 						<list_entry
+							value="FR:B"
+							display_value="B-type"
+							fr.display_value="Cible B"
+							short_description="Unified panel"
+							fr.short_description="Panneau unifié"
+							icon="icons/signals/C-C.svg"
+							icon_size="24"/>
+						<list_entry
 							value="FR:C"
 							display_value="C-type"
 							fr.display_value="Cible C"
+							short_description="Signal head or unified panel"
+							fr.short_description="Châssis-écran ou panneau unifié"
 							icon="icons/signals/C-C.svg"
+							icon_size="24"/>
+						<list_entry
+							value="FR:E"
+							display_value="E-type"
+							fr.display_value="Cible E"
+							short_description="Unified panel"
+							fr.short_description="Panneau unifié"
+							icon="icons/signals/F-C.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:F"
 							display_value="F-type"
 							fr.display_value="Cible F"
+							short_description="Signal head or unified panel"
+							fr.short_description="Châssis-écran ou panneau unifié"
 							icon="icons/signals/F-C.svg"
+							icon_size="24"/>
+						<list_entry
+							value="FR:G"
+							display_value="G-type"
+							fr.display_value="Cible G"
+							short_description="Unified panel"
+							fr.short_description="Panneau unifié"
+							icon="icons/signals/H-C.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:H"
 							display_value="H-type"
 							fr.display_value="Cible H"
+							short_description="Signal head or unified panel"
+							fr.short_description="Châssis-écran ou panneau unifié"
 							icon="icons/signals/H-C.svg"
 							icon_size="24"/>
 					</combo>
@@ -1217,6 +1633,34 @@
 					<preset_link preset_name="Intermediate Signal" text="" />
 
 					<link wiki="OpenRailwayMap/Tagging_in_France#Carré" />
+				</item>
+
+				<!-- B -->
+				<item
+					name="B-type Head"
+					fr.name="Cible B"
+					icon="icons/signals/C-C.svg"
+					type="node">
+					<label
+						text="Carré (B-type head)"
+						fr.text="Carré (Cible B)" />
+					<space />
+					<key key="railway:signal:main:shape" value="FR:B" />
+					<reference ref="cat_stop_signals" />
+					<space />
+					<multiselect
+						key="railway:signal:main:states"
+						text="Aspects"
+						fr.text="Aspects"
+						default=""
+						values_sort="false"
+						rows="5">
+						<reference ref="aspects_C_C" />
+						<reference ref="aspects_C_S" />
+						<reference ref="aspects_C_A" />
+						<reference ref="aspects_C_VL" />
+					</multiselect>
+					<reference ref="carre_tags" />
 				</item>
 
 				<!-- C -->
@@ -1239,60 +1683,40 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:C"
-							display_value="C"
-							short_description="Stop aspect"
-							fr.short_description="Carré"
-							icon="icons/signals/C-C.svg" icon_size="24"/>
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/C-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/C-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/C-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/C-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/C-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/C-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/C-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/C-VL.svg" icon_size="24"/>
+						<reference ref="aspects_C_C" />
+						<reference ref="aspects_C_S" />
+						<reference ref="aspects_C_M" />
+						<reference ref="aspects_C_A" />
+						<reference ref="aspects_C_VL" />
+					</multiselect>
+					<reference ref="carre_tags" />
+				</item>
+
+				<!-- E -->
+				<item
+					name="E-type Head"
+					fr.name="Cible E"
+					type="node"
+					icon="icons/signals/F-C.svg">
+					<label
+						text="Carré (E-type head)"
+						fr.text="Carré (Cible E)" />
+					<space />
+					<key key="railway:signal:main:shape" value="FR:E" />
+					<reference ref="cat_stop_signals" />
+					<space />
+					<multiselect
+						key="railway:signal:main:states"
+						text="Aspects"
+						fr.text="Aspects"
+						default=""
+						values_sort="false"
+						rows="5">
+						<reference ref="aspects_F_C" />
+						<reference ref="aspects_F_S" />
+						<reference ref="aspects_F_A" />
+						<reference ref="aspects_F_R" />
+						<reference ref="aspects_F_VL" />
 					</multiselect>
 					<reference ref="carre_tags" />
 				</item>
@@ -1317,78 +1741,43 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:C"
-							display_value="C"
-							short_description="Stop aspect"
-							fr.short_description="Carré"
-							icon="icons/signals/F-C.svg" icon_size="24"/>
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/F-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/F-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/F-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/F-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/F-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/F-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:R"
-							display_value="R"
-							short_description="30 km/h speed restriction"
-							fr.short_description="Ralentissement 30"
-							icon="icons/signals/F-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)"
-							display_value="(R)"
-							short_description="60 km/h speed restriction"
-							fr.short_description="Ralentissement 60"
-							icon="icons/signals/F-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)+(A)"
-							display_value="(R)+(A)"
-							short_description="60 km/h speed restriction and advance caution aspect"
-							fr.short_description="Ralentissement 60 et feu jaune clignotant"
-							icon="icons/signals/F-R-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/F-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/F-VL.svg" icon_size="24"/>
+						<reference ref="aspects_F_C" />
+						<reference ref="aspects_F_S" />
+						<reference ref="aspects_F_M" />
+						<reference ref="aspects_F_A" />
+						<reference ref="aspects_F_R" />
+						<reference ref="aspects_F_VL" />
+					</multiselect>
+					<reference ref="carre_tags" />
+				</item>
+
+				<!-- G -->
+				<item
+					name="G-type Head"
+					fr.name="Cible G"
+					type="node"
+					icon="icons/signals/H-C.svg">
+					<label
+						text="Carré (G-type head)"
+						fr.text="Carré (Cible G)" />
+					<space />
+					<key key="railway:signal:main:shape" value="FR:G" />
+					<reference ref="cat_stop_signals" />
+					<space />
+					<multiselect
+						key="railway:signal:main:states"
+						text="Aspects"
+						fr.text="Aspects"
+						default=""
+						values_sort="false"
+						rows="5">
+						<reference ref="aspects_H_C" />
+						<reference ref="aspects_H_S" />
+						<reference ref="aspects_H_M" />
+						<reference ref="aspects_H_RR" />
+						<reference ref="aspects_H_A" />
+						<reference ref="aspects_H_R" />
+						<reference ref="aspects_H_VL" />
 					</multiselect>
 					<reference ref="carre_tags" />
 				</item>
@@ -1413,114 +1802,13 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:C"
-							display_value="C"
-							short_description="Stop aspect"
-							fr.short_description="Carré"
-							icon="icons/signals/H-C.svg" icon_size="24"/>
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/H-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/H-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/H-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/H-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR"
-							display_value="RR"
-							short_description="30 km/h speed reminder"
-							fr.short_description="Rappel 30"
-							icon="icons/signals/H-RR.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR+A"
-							display_value="RR+A"
-							short_description="30 km/h speed reminder and caution aspect"
-							fr.short_description="Rappel 30 et Avertissement"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR+(A)"
-							display_value="RR+(A)"
-							short_description="30 km/h speed reminder and advance caution aspect"
-							fr.short_description="Rappel 30 et feu jaune clignotant"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)"
-							display_value="(RR)"
-							short_description="60 km/h speed reminder"
-							fr.short_description="Rappel 60"
-							icon="icons/signals/H-RR.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)+A"
-							display_value="(RR)+A"
-							short_description="60 km/h speed reminder and caution aspect"
-							fr.short_description="Rappel 60 et Avertissement"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)+(A)"
-							display_value="(RR)+(A)"
-							short_description="60 km/h speed reminder and advance caution aspect"
-							fr.short_description="Rappel 60 et feu jaune clignotant"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/H-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/H-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:R"
-							display_value="R"
-							short_description="30 km/h speed restriction"
-							fr.short_description="Ralentissement 30"
-							icon="icons/signals/H-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)"
-							display_value="(R)"
-							short_description="60 km/h speed restriction"
-							fr.short_description="Ralentissement 60"
-							icon="icons/signals/H-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)+(A)"
-							display_value="(R)+(A)"
-							short_description="60 km/h speed restriction and advance caution aspect"
-							fr.short_description="Ralentissement 60 et feu jaune clignotant"
-							icon="icons/signals/H-R-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/H-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/H-VL.svg" icon_size="24"/>
+						<reference ref="aspects_H_C" />
+						<reference ref="aspects_H_S" />
+						<reference ref="aspects_H_M" />
+						<reference ref="aspects_H_RR" />
+						<reference ref="aspects_H_A" />
+						<reference ref="aspects_H_R" />
+						<reference ref="aspects_H_VL" />
 					</multiselect>
 					<reference ref="carre_tags" />
 				</item>
@@ -1704,31 +1992,49 @@
 							value="FR:A"
 							display_value="A-type"
 							fr.display_value="Cible A"
+							short_description="Signal head"
+							fr.short_description="Châssis-écran"
 							icon="icons/signals/A-Cv.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:C"
 							display_value="C-type"
 							fr.display_value="Cible C"
+							short_description="Signal head or unified panel"
+							fr.short_description="Châssis-écran ou panneau unifié"
 							icon="icons/signals/C-Cv.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:F"
 							display_value="F-type"
 							fr.display_value="Cible F"
+							short_description="Signal head"
+							fr.short_description="Châssis-écran"
 							icon="icons/signals/F-Cv.svg"
+							icon_size="24"/>
+						<list_entry
+							value="FR:G"
+							display_value="G-type"
+							fr.display_value="Cible G"
+							short_description="Unified panel"
+							fr.short_description="Panneau unifié"
+							icon="icons/signals/H-Cv.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:H"
 							display_value="H-type"
 							fr.display_value="Cible H"
+							short_description="Signal head"
+							fr.short_description="Châssis-écran"
 							icon="icons/signals/H-Cv.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:K"
 							display_value="K-type"
 							fr.display_value="Cible K"
-							icon="icons/signals/K-Cv.svg"
+							short_description="Unified panel"
+							fr.short_description="Panneau unifié"
+							icon="icons/signals/A-Cv.svg"
 							icon_size="24"/>
 					</combo>
 
@@ -1763,24 +2069,8 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:Cv"
-							display_value="Cv"
-							short_description="Shunt stop"
-							fr.short_description="Carré violet"
-							icon="icons/signals/A-Cv.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/A-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/A-M.svg" icon_size="24"/>
+						<reference ref="aspects_A_Cv" />
+						<reference ref="aspects_A_M" />
 					</multiselect>
 					<reference ref="cv_tags" />
 				</item>
@@ -1807,60 +2097,11 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:Cv"
-							display_value="Cv"
-							short_description="Shunt stop"
-							fr.short_description="Carré violet"
-							icon="icons/signals/C-Cv.svg" icon_size="24"/>
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/C-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/C-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/C-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/C-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/C-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/C-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/C-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/C-VL.svg" icon_size="24"/>
+						<reference ref="aspects_C_Cv" />
+						<reference ref="aspects_C_S" />
+						<reference ref="aspects_C_M" />
+						<reference ref="aspects_C_A" />
+						<reference ref="aspects_C_VL" />
 					</multiselect>
 					<reference ref="cv_tags" />
 				</item>
@@ -1887,78 +2128,44 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:Cv"
-							display_value="Cv"
-							short_description="Shunt stop"
-							fr.short_description="Carré violet"
-							icon="icons/signals/F-Cv.svg" icon_size="24"/>
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/F-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/F-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/F-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/F-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/F-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/F-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:R"
-							display_value="R"
-							short_description="30 km/h speed restriction"
-							fr.short_description="Ralentissement 30"
-							icon="icons/signals/F-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)"
-							display_value="(R)"
-							short_description="60 km/h speed restriction"
-							fr.short_description="Ralentissement 60"
-							icon="icons/signals/F-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)+(A)"
-							display_value="(R)+(A)"
-							short_description="60 km/h speed restriction and advance caution aspect"
-							fr.short_description="Ralentissement 60 et feu jaune clignotant"
-							icon="icons/signals/F-R-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/F-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/F-VL.svg" icon_size="24"/>
+						<reference ref="aspects_F_Cv" />
+						<reference ref="aspects_F_S" />
+						<reference ref="aspects_F_M" />
+						<reference ref="aspects_F_A" />
+						<reference ref="aspects_F_R" />
+						<reference ref="aspects_F_VL" />
+					</multiselect>
+					<reference ref="cv_tags" />
+				</item>
+
+				<!-- G -->
+				<item
+					name="G-type Head"
+					fr.name="Cible G"
+					type="node"
+					icon="icons/signals/H-Cv.svg"
+					match_expression="-&quot;railway:signal:position&quot;=ground -&quot;railway:signal:main:arrangement&quot;=*">
+					<label
+						text="Carré violet (G-type head)"
+						fr.text="Carré violet (Cible G)" />
+					<space />
+					<key key="railway:signal:main:shape" value="FR:G" />
+					<key key="railway:signal:main:arrangement" match="none" />
+					<reference ref="cat_stop_signals" />
+					<space />
+					<multiselect
+						key="railway:signal:main:states"
+						text="Aspects"
+						fr.text="Aspects"
+						default=""
+						values_sort="false"
+						rows="5">
+						<reference ref="aspects_H_Cv" />
+						<reference ref="aspects_H_S" />
+						<reference ref="aspects_H_M" />
+						<reference ref="aspects_H_RR" />
+						<reference ref="aspects_H_A" />
+						<reference ref="aspects_H_VL" />
 					</multiselect>
 					<reference ref="cv_tags" />
 				</item>
@@ -1985,114 +2192,13 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:Cv"
-							display_value="Cv"
-							short_description="Shunt stop"
-							fr.short_description="Carré violet"
-							icon="icons/signals/H-Cv.svg" icon_size="24"/>
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/H-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/H-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/H-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/H-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR"
-							display_value="RR"
-							short_description="30 km/h speed reminder"
-							fr.short_description="Rappel 30"
-							icon="icons/signals/H-RR.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR+A"
-							display_value="RR+A"
-							short_description="30 km/h speed reminder and caution aspect"
-							fr.short_description="Rappel 30 et Avertissement"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR+(A)"
-							display_value="RR+(A)"
-							short_description="30 km/h speed reminder and advance caution aspect"
-							fr.short_description="Rappel 30 et feu jaune clignotant"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)"
-							display_value="(RR)"
-							short_description="60 km/h speed reminder"
-							fr.short_description="Rappel 60"
-							icon="icons/signals/H-RR.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)+A"
-							display_value="(RR)+A"
-							short_description="60 km/h speed reminder and caution aspect"
-							fr.short_description="Rappel 60 et Avertissement"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)+(A)"
-							display_value="(RR)+(A)"
-							short_description="60 km/h speed reminder and advance caution aspect"
-							fr.short_description="Rappel 60 et feu jaune clignotant"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/H-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/H-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:R"
-							display_value="R"
-							short_description="30 km/h speed restriction"
-							fr.short_description="Ralentissement 30"
-							icon="icons/signals/H-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)"
-							display_value="(R)"
-							short_description="60 km/h speed restriction"
-							fr.short_description="Ralentissement 60"
-							icon="icons/signals/H-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)+(A)"
-							display_value="(R)+(A)"
-							short_description="60 km/h speed restriction and advance caution aspect"
-							fr.short_description="Ralentissement 60 et feu jaune clignotant"
-							icon="icons/signals/H-R-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/H-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/H-VL.svg" icon_size="24"/>
+						<reference ref="aspects_H_Cv" />
+						<reference ref="aspects_H_S" />
+						<reference ref="aspects_H_M" />
+						<reference ref="aspects_H_RR" />
+						<reference ref="aspects_H_A" />
+						<reference ref="aspects_H_R" />
+						<reference ref="aspects_H_VL" />
 					</multiselect>
 					<reference ref="cv_tags" />
 				</item>
@@ -2102,11 +2208,11 @@
 					name="K-type Head"
 					fr.name="Cible K"
 					type="node"
-					icon="icons/signals/K-Cv.svg"
+					icon="icons/signals/A-Cv.svg"
 					match_expression="-&quot;railway:signal:position&quot;=ground -&quot;railway:signal:main:arrangement&quot;=*">
 					<label
 						text="Carré violet (K-type head)"
-						fr.text="Carré violet (Cible K)" />
+						fr.text="Carré violet (cible K)" />
 					<space />
 					<key key="railway:signal:main:shape" value="FR:K" />
 					<key key="railway:signal:main:arrangement" match="none" />
@@ -2119,24 +2225,8 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:Cv"
-							display_value="Cv"
-							short_description="Shunt stop"
-							fr.short_description="Carré violet"
-							icon="icons/signals/K-Cv.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/K-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/K-M.svg" icon_size="24"/>
+						<reference ref="aspects_A_Cv" />
+						<reference ref="aspects_A_M" />
 					</multiselect>
 					<reference ref="cv_tags" />
 				</item>
@@ -2269,31 +2359,49 @@
 							value="FR:A"
 							display_value="A-type"
 							fr.display_value="Cible A"
+							short_description="Signal head or unified panel"
+							fr.short_description="Châssis-écran ou panneau unifié"
 							icon="icons/signals/A-S.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:C"
 							display_value="C-type"
 							fr.display_value="Cible C"
+							short_description="Signal head"
+							fr.short_description="Châssis-écran"
 							icon="icons/signals/C-S.svg"
+							icon_size="24"/>
+						<list_entry
+							value="FR:E"
+							display_value="E-type"
+							fr.display_value="Cible E"
+							short_description="Unified panel"
+							fr.short_description="Panneau unifié"
+							icon="icons/signals/F-S.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:F"
 							display_value="F-type"
 							fr.display_value="Cible F"
+							short_description="Signal head or unified panel"
+							fr.short_description="Châssis-écran ou panneau unifié"
 							icon="icons/signals/F-S.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:H"
 							display_value="H-type"
 							fr.display_value="Cible H"
+							short_description="Signal head"
+							fr.short_description="Châssis-écran"
 							icon="icons/signals/H-S.svg"
 							icon_size="24"/>
 						<list_entry
 							value="FR:K"
 							display_value="K-type"
 							fr.display_value="Cible K"
-							icon="icons/signals/K-S.svg"
+							short_description="Unified panel"
+							fr.short_description="Panneau unifié"
+							icon="icons/signals/A-S.svg"
 							icon_size="24"/>
 					</combo>
 
@@ -2320,42 +2428,9 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/A-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/A-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/A-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/A-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/A-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/A-VL.svg" icon_size="24"/>
+						<reference ref="aspects_A_S" />
+						<reference ref="aspects_A_A" />
+						<reference ref="aspects_A_VL" />
 					</multiselect>
 					<reference ref="semaphore_tags" />
 				</item>
@@ -2380,54 +2455,38 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/C-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/C-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/C-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/C-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/C-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/C-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/C-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/C-VL.svg" icon_size="24"/>
+						<reference ref="aspects_C_S" />
+						<reference ref="aspects_C_M" />
+						<reference ref="aspects_C_A" />
+						<reference ref="aspects_C_VL" />
+					</multiselect>
+					<reference ref="semaphore_tags" />
+				</item>
+
+				<!-- E -->
+				<item
+					name="E-type Head"
+					fr.name="Cible E"
+					type="node"
+					icon="icons/signals/F-S.svg">
+					<label
+						text="Sémaphore (E-type head)"
+						fr.text="Sémaphore (Cible E)" />
+					<space />
+					<key key="railway:signal:main:shape" value="FR:E" />
+					<reference ref="cat_stop_signals" />
+					<space />
+					<multiselect
+						key="railway:signal:main:states"
+						text="Aspects"
+						fr.text="Aspects"
+						default=""
+						values_sort="false"
+						rows="5">
+						<reference ref="aspects_F_S" />
+						<reference ref="aspects_F_A" />
+						<reference ref="aspects_F_R" />
+						<reference ref="aspects_F_VL" />
 					</multiselect>
 					<reference ref="semaphore_tags" />
 				</item>
@@ -2452,72 +2511,11 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/F-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/F-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/F-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/F-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/F-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/F-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:R"
-							display_value="R"
-							short_description="30 km/h speed restriction"
-							fr.short_description="Ralentissement 30"
-							icon="icons/signals/F-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)"
-							display_value="(R)"
-							short_description="60 km/h speed restriction"
-							fr.short_description="Ralentissement 60"
-							icon="icons/signals/F-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)+(A)"
-							display_value="(R)+(A)"
-							short_description="60 km/h speed restriction and advance caution aspect"
-							fr.short_description="Ralentissement 60 et feu jaune clignotant"
-							icon="icons/signals/F-R-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/F-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/F-VL.svg" icon_size="24"/>
+						<reference ref="aspects_F_S" />
+						<reference ref="aspects_F_M" />
+						<reference ref="aspects_F_A" />
+						<reference ref="aspects_F_R" />
+						<reference ref="aspects_F_VL" />
 					</multiselect>
 					<reference ref="semaphore_tags" />
 				</item>
@@ -2542,108 +2540,12 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/H-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/H-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:M"
-							display_value="M"
-							short_description="Shunting aspect"
-							fr.short_description="Feu blanc"
-							icon="icons/signals/H-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(M)"
-							display_value="(M)"
-							short_description="Flashing white light"
-							fr.short_description="Feu blanc clignotant"
-							icon="icons/signals/H-M.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR"
-							display_value="RR"
-							short_description="30 km/h speed reminder"
-							fr.short_description="Rappel 30"
-							icon="icons/signals/H-RR.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR+A"
-							display_value="RR+A"
-							short_description="30 km/h speed reminder and caution aspect"
-							fr.short_description="Rappel 30 et Avertissement"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:RR+(A)"
-							display_value="RR+(A)"
-							short_description="30 km/h speed reminder and advance caution aspect"
-							fr.short_description="Rappel 30 et feu jaune clignotant"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)"
-							display_value="(RR)"
-							short_description="60 km/h speed reminder"
-							fr.short_description="Rappel 60"
-							icon="icons/signals/H-RR.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)+A"
-							display_value="(RR)+A"
-							short_description="60 km/h speed reminder and caution aspect"
-							fr.short_description="Rappel 60 et Avertissement"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(RR)+(A)"
-							display_value="(RR)+(A)"
-							short_description="60 km/h speed reminder and advance caution aspect"
-							fr.short_description="Rappel 60 et feu jaune clignotant"
-							icon="icons/signals/H-RR-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:A"
-							display_value="A"
-							short_description="Caution aspect"
-							fr.short_description="Avertissement"
-							icon="icons/signals/H-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(A)"
-							display_value="(A)"
-							short_description="Advance caution aspect"
-							fr.short_description="Feu jaune clignotant"
-							icon="icons/signals/H-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:R"
-							display_value="R"
-							short_description="30 km/h speed restriction"
-							fr.short_description="Ralentissement 30"
-							icon="icons/signals/H-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)"
-							display_value="(R)"
-							short_description="60 km/h speed restriction"
-							fr.short_description="Ralentissement 60"
-							icon="icons/signals/H-R.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(R)+(A)"
-							display_value="(R)+(A)"
-							short_description="60 km/h speed restriction and advance caution aspect"
-							fr.short_description="Ralentissement 60 et feu jaune clignotant"
-							icon="icons/signals/H-R-A.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/H-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/H-VL.svg" icon_size="24"/>
+						<reference ref="aspects_H_S" />
+						<reference ref="aspects_H_M" />
+						<reference ref="aspects_H_RR" />
+						<reference ref="aspects_H_A" />
+						<reference ref="aspects_H_R" />
+						<reference ref="aspects_H_VL" />
 					</multiselect>
 					<reference ref="semaphore_tags" />
 				</item>
@@ -2653,7 +2555,7 @@
 					name="K-type Head"
 					fr.name="Cible K"
 					type="node"
-					icon="icons/signals/K-S.svg">
+					icon="icons/signals/A-S.svg">
 					<label
 						text="Sémaphore (K-type head)"
 						fr.text="Sémaphore (Cible K)" />
@@ -2668,30 +2570,8 @@
 						default=""
 						values_sort="false"
 						rows="5">
-						<list_entry
-							value="FR:S"
-							display_value="S"
-							short_description="Stop and proceed aspect"
-							fr.short_description="Sémaphore"
-							icon="icons/signals/K-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(S)"
-							display_value="(S)"
-							short_description="Flashing red light"
-							fr.short_description="Feu rouge clignotant"
-							icon="icons/signals/K-S.svg" icon_size="24"/>
-						<list_entry
-							value="FR:VL"
-							display_value="VL"
-							short_description="Clear aspect"
-							fr.short_description="Feu vert"
-							icon="icons/signals/K-VL.svg" icon_size="24"/>
-						<list_entry
-							value="FR:(VL)"
-							display_value="(VL)"
-							short_description="Flashing green light"
-							fr.short_description="Feu vert clignotant"
-							icon="icons/signals/K-VL.svg" icon_size="24"/>
+						<reference ref="aspects_A_S" />
+						<reference ref="aspects_A_VL" />
 					</multiselect>
 					<reference ref="semaphore_tags" />
 				</item>
@@ -3794,7 +3674,7 @@
 						editable="false"/>
 					<combo
 						key="railway:signal:speed_limit_distant:switchable:turn_direction"
-						text="Speed restricted route"
+						text="Speed-restricted route"
 						fr.text="Route à vitesse restreinte"
 						editable="false"
 						values_sort="false">
@@ -6873,12 +6753,12 @@
 
 					<!-- Distant -->
 					<item
-						name="Distant Neutral Section"
+						name="Advance Warning of Neutral Section"
 						fr.name="Zone de Sectionnement à Distance"
 						type="node"
 						icon="icons/signs/ETCS/distant_neutral_section.svg">
 						<label
-							text="Distant begin of neutral section"
+							text="Neutral section advance signal"
 							fr.text="Zone de Sectionnement à Distance" />
 						<space />
 						<key key="railway:signal:electricity" value="ETCS:power_off_advance" />
@@ -6888,14 +6768,14 @@
 						<link wiki="OpenRailwayMap/ETCS_Markers#Distant_begin_of_neutral_section" />
 					</item>
 
-					<!-- Begin -->
+					<!-- Start -->
 					<item
-						name="Begin of Neutral Section"
+						name="Start of Neutral Section"
 						fr.name="Début de Zone de Sectionnement"
 						type="node"
 						icon="icons/signs/ETCS/neutral_section.svg">
 						<label
-							text="Begin of neutral section"
+							text="Start of neutral section"
 							fr.text="Début de zone de sectionnement" />
 						<space />
 						<key key="railway:signal:electricity" value="ETCS:power_off" />
@@ -6907,12 +6787,12 @@
 
 					<!-- End -->
 					<item
-						name="End of Neutral section"
+						name="End of Neutral Section"
 						fr.name="Fin de Zone de Sectionnement"
 						type="node"
 						icon="icons/signs/ETCS/end_of_neutral_section.svg">
 						<label
-							text="End of Neutral section"
+							text="End of neutral section"
 							fr.text="Fin de zone de sectionnement" />
 						<space />
 						<key key="railway:signal:electricity" value="ETCS:power_on" />
@@ -6947,7 +6827,7 @@
 						<link wiki="OpenRailwayMap/ETCS_Markers#Distant_Lower_pantograph" />
 					</item>
 
-					<!-- Begin -->
+					<!-- Start -->
 					<item
 						name="Lower Pantograph"
 						fr.name="Baissez Panto"

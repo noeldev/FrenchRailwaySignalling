@@ -11,7 +11,8 @@ namespace Signalling.Presets;
 //   - resolve <reference> elements against <chunk> definitions (recursively),
 //   - flatten transparent containers (<optional>, <checkgroup>),
 //   - emit one entry per fixed <key>, <text>, <check> and per <combo> /
-//     <multiselect> value (both comma lists and <list_entry> children),
+//     <multiselect> value (both comma lists and <list_entry> children, the
+//     latter possibly shared through a <reference> to a chunk of entries),
 //   - skip <key match="none"> elements, which are match conditions only,
 //   - emit entries from chunks that no item references, treating them as
 //     declaration-only tags (added after the items, in traversal order).
@@ -327,8 +328,10 @@ public sealed class PresetParser
             }
         }
 
-        // Form B: explicit <list_entry> children.
-        foreach (var entry in element.Elements().Where(e => e.Name.LocalName == "list_entry"))
+        // Form B: explicit <list_entry> children, or entries of a referenced chunk.
+        var entries = Flatten(element.Elements(), new HashSet<string>(StringComparer.Ordinal))
+            .Where(e => e.Name.LocalName == "list_entry");
+        foreach (var entry in entries)
         {
             var value = entry.Attribute("value")?.Value;
             if (string.IsNullOrEmpty(value))

@@ -196,11 +196,6 @@
       "to": "FR:TIV-D"
     },
     {
-      "key": "railway:signal:main:shape",
-      "from": "FR:B",
-      "to": "FR:C"
-    },
-    {
       "key": "railway:signal:route:states",
       "from": "(FR:ID1/FR:ID2)",
       "to": "FR:ID1;FR:ID2"
