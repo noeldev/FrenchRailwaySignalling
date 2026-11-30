@@ -1,9 +1,9 @@
 ﻿{{!--
 Wiki page: OpenRailwayMap/Tagging_in_France
-Last edited: 2026-11-26 02:27:50 UTC
+Last edited: 2026-11-30 05:02:02 UTC
 Last editor: Noeld
-Last edit comment: /* Tableau Indicateur de Niveau à Distance */ use a container to map grouped signals
-Backup date: 2026-11-26 18:15:38 UTC
+Last edit comment: /* B board */ add gallery icons and update description
+Backup date: 2026-11-30 05:16:34 UTC
 Source URL: https://wiki.openstreetmap.org/wiki/OpenRailwayMap/Tagging_in_France
 --}}
 
@@ -304,7 +304,7 @@ File:Pancarte Signaux à Droite.svg|Signals on right sign
 </gallery>
 
 * {{Tag|railway:signal:minor|FR:signals_on_right}}
-* {{Tag|railway:signal:minor:form|sign}}
+* {{Tag|railway:signal:minor:form||({{TagValue|railway:signal:minor:form|sign}}/{{TagValue|railway:signal:minor:form|light}})}}
 
 == Signals on left sign ==
 This sign indicates that trackside signals are installed on the left-hand side of the track.
@@ -314,7 +314,7 @@ File:Pancarte Signaux à Gauche.svg|Signals on left sign
 </gallery>
 
 * {{Tag|railway:signal:minor|FR:signals_on_left}}
-* {{Tag|railway:signal:minor:form|sign}}
+* {{Tag|railway:signal:minor:form||({{TagValue|railway:signal:minor:form|sign}}/{{TagValue|railway:signal:minor:form|light}})}}
 
 =Mirlitons=
 ''Mirlitons'' are non-illuminated boards used to mark the approach to signals that cannot be seen from a sufficient distance. Three boards are generally installed approximately 100 m apart, displaying three, two and one diagonal black bands respectively. Thus, Types I, II and III generally indicate distances of about 300 m, 200 m and 100 m before the signal. In some cases, fewer boards may be used.
@@ -619,7 +619,7 @@ A '''Tableau Lumineux de Direction''' (TLD) displays route information using ill
 TLDs are normally grouped with the signals controlling the relevant routes. Due to their limited visibility at distance, their use is restricted to routes approached at speeds of 60 km/h or less. An ID is used when this condition is not met. An ID is also generally preferred when a junction offers more than two geographical directions.
 
 <gallery>
-File:TLD_box.svg|Wide light box ({{TagValue|railway:signal:route_distant:shape|wide}})
+File:TLD_box.svg|Wide light box ({{TagValue|railway:signal:route:shape|wide}})
 File:TLD_V2_box.svg|Double light box (default)
 </gallery>
 
@@ -661,29 +661,34 @@ Optional tags:
 Level indicators are used for routes involving significant level differences, such as access to underground stations, where only designated rolling stock is permitted.
 
 == Tableau Indicateur de Niveau à Distance ==
-The '''Tableau Indicateur de Niveau à Distance''' (TIND) is installed at the distant signal(s) and indicates the level of the route ahead. It displays one of the two branches of a white, horizontally oriented Y-shaped symbol on a black background: the upper branch indicates a route to the surface, while the lower branch indicates a route underground.
+
+The '''Tableau Indicateur de Niveau à Distance''' (TIND) is installed at distant signal(s) and indicates whether the route ahead leads to the surface or underground. Its lightboxes can be mounted together or installed separately.
+
+Each lightbox displays one of the two branches of a white, sideways Y-shaped symbol on a black background: the upper branch indicates a route to the surface, while the lower branch indicates a route underground.
 
 <gallery>
-<!-- TODO add icons -->
+File:TIND (surface).svg|TIND indicating a route to the [[Key:railway:signal:level_distant:surface|surface]]
+File:TIND (souterrain).svg|TIND indicating a route [[Key:railway:signal:level_distant:underground|underground]]
+File:TIND (éteint).svg|Unlit TIND
 </gallery>
 
+=== Route to the surface ===
+
 * {{Tag|railway:signal:level_distant|FR:level_indicator}}
-* {{Tag|railway:signal:level_distant:surface|FR:TIND}}  (route leads to the surface)
+* {{Tag|railway:signal:level_distant:surface|FR:TIND}}
 * {{Tag|railway:signal:level_distant:surface:form|light}}
 
-<gallery>
-<!-- TODO add icons -->
-</gallery>
+=== Route underground ===
 
 * {{Tag|railway:signal:level_distant|FR:level_indicator}}
-* {{Tag|railway:signal:level_distant:underground|FR:TIND}}  (route leads underground)
+* {{Tag|railway:signal:level_distant:underground|FR:TIND}}
 * {{Tag|railway:signal:level_distant:underground:form|light}}
 
 == B board ==
-At the protecting [[#Carré|Carré]], a reminder board repeats the level indication given by the TIND. For suburban underground stations, this board displays a white letter '''B''' on a black background. The letter stands for ''banlieue'' (suburban).
+The '''B board''' is a reminder board installed at the protecting [[#Carré|Carré]], where it repeats the level indication shown by the [[#Tableau_Indicateur_de_Niveau_à_Distance|TIND]]. For suburban underground stations, it displays a white letter '''B''' on a black background. The letter stands for ''banlieue'' (suburban).
 
 <gallery>
-<!-- TODO add icons -->
+File:Tableau B (TI66).svg|B board (TI66 lightbox)
 </gallery>
 
 * {{Tag|railway:signal:level|FR:B}}

@@ -1,6 +1,6 @@
 ﻿# OSM Wiki Pages Backup
 
-**Backup generated:** 2026-11-26 18:15:38 UTC<br>
+**Backup generated:** 2026-11-30 05:16:34 UTC<br>
 **Category:** main<br>
 **Total pages:** 5<br>
 **Successfully backed up:** 5
@@ -41,9 +41,9 @@
 
 - **File:** [OpenRailwayMap/Tagging_in_France.wiki](OpenRailwayMap/Tagging_in_France.wiki)
 - **Wiki URL:** [OpenRailwayMap/Tagging_in_France](https://wiki.openstreetmap.org/wiki/OpenRailwayMap/Tagging_in_France)
-- **Last edited:** 2026-11-26 02:27:50 UTC
+- **Last edited:** 2026-11-30 05:02:02 UTC
 - **Last editor:** Noeld
-- **Edit comment:** /* Tableau Indicateur de Niveau à Distance */ use a container to map grouped signals
+- **Edit comment:** /* B board */ add gallery icons and update description
 
 ## About
 
