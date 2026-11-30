@@ -2,7 +2,7 @@
 <presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0"
     author="Noël Danjou"
 	icon="icons/SNCF_logo.png"
-    version="1.46_2026-11-29"
+    version="1.46_2026-11-30"
     description="Presets for French railway signalling"
     fr.description="Préréglages pour la signalisation ferroviaire en France"
     shortdescription="French Railway Signalling"
@@ -2787,29 +2787,11 @@
 						fr.short_description="Ralentissement 30"
 						icon="icons/signals/R-R.svg" icon_size="24"/>
 					<list_entry
-						value="FR:R+A"
-						display_value="R+A"
-						short_description="30 km/h speed restriction and caution aspect"
-						fr.short_description="Ralentissement 30 et Avertissement"
-						icon="icons/signals/R-R-A.svg" icon_size="24"/>
-					<list_entry
-						value="FR:R+(A)"
-						display_value="R+(A)"
-						short_description="30 km/h speed restriction and advance caution aspect"
-						fr.short_description="Ralentissement 30 et feu jaune clignotant"
-						icon="icons/signals/R-R-A.svg" icon_size="24"/>
-					<list_entry
 						value="FR:(R)"
 						display_value="(R)"
 						short_description="60 km/h speed restriction"
 						fr.short_description="Ralentissement 60"
 						icon="icons/signals/R-R.svg" icon_size="24"/>
-					<list_entry
-						value="FR:(R)+A"
-						display_value="(R)+A"
-						short_description="60 km/h speed restriction and caution aspect"
-						fr.short_description="Ralentissement 60 et Avertissement"
-						icon="icons/signals/R-R-A.svg" icon_size="24"/>
 					<list_entry
 						value="FR:(R)+(A)"
 						display_value="(R)+(A)"
@@ -2877,29 +2859,11 @@
 						fr.short_description="Ralentissement 30"
 						icon="icons/signals/R-R.svg" icon_size="24"/>
 					<list_entry
-						value="FR:R+A"
-						display_value="R+A"
-						short_description="30 km/h speed restriction and caution aspect"
-						fr.short_description="Ralentissement 30 et Avertissement"
-						icon="icons/signals/R-R-A.svg" icon_size="24"/>
-					<list_entry
-						value="FR:R+(A)"
-						display_value="R+(A)"
-						short_description="30 km/h speed restriction and advance caution aspect"
-						fr.short_description="Ralentissement 30 et feu jaune clignotant"
-						icon="icons/signals/R-R-A.svg" icon_size="24"/>
-					<list_entry
 						value="FR:(R)"
 						display_value="(R)"
 						short_description="60 km/h speed restriction"
 						fr.short_description="Ralentissement 60"
 						icon="icons/signals/R-R.svg" icon_size="24"/>
-					<list_entry
-						value="FR:(R)+A"
-						display_value="(R)+A"
-						short_description="60 km/h speed restriction and caution aspect"
-						fr.short_description="Ralentissement 60 et Avertissement"
-						icon="icons/signals/R-R-A.svg" icon_size="24"/>
 					<list_entry
 						value="FR:(R)+(A)"
 						display_value="(R)+(A)"

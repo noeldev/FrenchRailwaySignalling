@@ -92,6 +92,21 @@
     },
     {
       "key": "railway:signal:distant:states",
+      "from": "FR:R+A",
+      "to": ""
+    },
+    {
+      "key": "railway:signal:distant:states",
+      "from": "FR:R+(A)",
+      "to": ""
+    },
+    {
+      "key": "railway:signal:distant:states",
+      "from": "FR:(R)+A",
+      "to": ""
+    },
+    {
+      "key": "railway:signal:distant:states",
       "from": "FR:VLc",
       "to": "FR:(VL)"
     },
