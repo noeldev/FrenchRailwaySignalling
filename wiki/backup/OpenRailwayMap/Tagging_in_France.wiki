@@ -1,9 +1,9 @@
 ﻿{{!--
 Wiki page: OpenRailwayMap/Tagging_in_France
-Last edited: 2026-11-30 05:02:02 UTC
+Last edited: 2026-11-30 19:56:27 UTC
 Last editor: Noeld
-Last edit comment: /* B board */ add gallery icons and update description
-Backup date: 2026-11-30 05:16:34 UTC
+Last edit comment: /* Level indicators */ minor description revision
+Backup date: 2026-11-30 19:58:38 UTC
 Source URL: https://wiki.openstreetmap.org/wiki/OpenRailwayMap/Tagging_in_France
 --}}
 
@@ -293,24 +293,29 @@ For example, a double light box displaying a '''D board''' on the left and a '''
 * {{Tag|railway:signal:lightbox:right|FR:TECS}}
 * {{TagKey|railway:signal:lightbox:ref|}}=''123456''
 
-=Signal position indicators=
-Signs that inform the driver about the side on which trackside signals are installed after a signalling or signal placement transition, such as a change between left-hand and right-hand running or between cab signalling and lineside signalling.
+= Signal position indicators =
 
-== Signals on right sign ==
-This sign indicates that trackside signals are installed on the right-hand side of the track.
+These boards inform drivers of the side of the track on which trackside signals are installed. They are placed at transitions in signal placement, such as between sections with left-hand and right-hand running, or between cab-signalled and lineside-signalled sections.
+
+== Signals on the right ==
+
+This board indicates that trackside signals are installed on the right-hand side of the track.
 
 <gallery>
-File:Pancarte Signaux à Droite.svg|Signals on right sign
+File:Pancarte Signaux à Droite.svg|Non-illuminated board ({{TagValue|railway:signal:minor:form|sign}})
+File:Tableau Signaux à Droite (TI66).svg|Switchable lightbox ({{TagValue|railway:signal:minor:form|light}})
 </gallery>
 
 * {{Tag|railway:signal:minor|FR:signals_on_right}}
 * {{Tag|railway:signal:minor:form||({{TagValue|railway:signal:minor:form|sign}}/{{TagValue|railway:signal:minor:form|light}})}}
 
-== Signals on left sign ==
-This sign indicates that trackside signals are installed on the left-hand side of the track.
+== Signals on the left ==
+
+This board indicates that trackside signals are installed on the left-hand side of the track.
 
 <gallery>
-File:Pancarte Signaux à Gauche.svg|Signals on left sign
+File:Pancarte Signaux à Gauche.svg|Non-illuminated board ({{TagValue|railway:signal:minor:form|sign}})
+File:Tableau Signaux à Gauche (TI66).svg|Switchable lightbox ({{TagValue|railway:signal:minor:form|light}})
 </gallery>
 
 * {{Tag|railway:signal:minor|FR:signals_on_left}}
@@ -658,11 +663,11 @@ Optional tags:
 
 = Level indicators =
 
-Level indicators are used for routes involving significant level differences, such as access to underground stations, where only designated rolling stock is permitted.
+Level indicators identify routes leading to different levels, particularly routes to underground stations that can only be accessed by designated rolling stock.
 
 == Tableau Indicateur de Niveau à Distance ==
 
-The '''Tableau Indicateur de Niveau à Distance''' (TIND) is installed at distant signal(s) and indicates whether the route ahead leads to the surface or underground. Its lightboxes can be mounted together or installed separately.
+The '''Tableau Indicateur de Niveau à Distance''' (TIND) is installed at distant signals and indicates whether the route ahead leads to the surface or underground. Its lightboxes can be grouped together or installed separately.
 
 Each lightbox displays one of the two branches of a white, sideways Y-shaped symbol on a black background: the upper branch indicates a route to the surface, while the lower branch indicates a route underground.
 
@@ -685,10 +690,11 @@ File:TIND (éteint).svg|Unlit TIND
 * {{Tag|railway:signal:level_distant:underground:form|light}}
 
 == B board ==
-The '''B board''' is a reminder board installed at the protecting [[#Carré|Carré]], where it repeats the level indication shown by the [[#Tableau_Indicateur_de_Niveau_à_Distance|TIND]]. For suburban underground stations, it displays a white letter '''B''' on a black background. The letter stands for ''banlieue'' (suburban).
+
+The '''B board''' is a reminder board placed at the protecting [[#Carré|Carré]]. It repeats the level indication shown by the [[#Tableau_Indicateur_de_Niveau_à_Distance|TIND]]. For routes to underground stations on suburban lines, it displays a white letter '''B''' on a black background. The letter stands for ''banlieue'' (suburban service).
 
 <gallery>
-File:Tableau B (TI66).svg|B board (TI66 lightbox)
+File:Tableau B (TI66).svg|B lightbox
 </gallery>
 
 * {{Tag|railway:signal:level|FR:B}}
