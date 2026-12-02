@@ -2,7 +2,7 @@
 <presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0"
     author="Noël Danjou"
 	icon="icons/SNCF_logo.png"
-    version="1.46_2026-11-30"
+    version="1.47_2026-12-02"
     description="Presets for French railway signalling"
     fr.description="Préréglages pour la signalisation ferroviaire en France"
     shortdescription="French Railway Signalling"
@@ -320,17 +320,7 @@
 			length="7" />
 	</chunk>
 
-	<!-- Level Indicators (B board) -->
-	<chunk id="cat_level">
-		<reference ref="base_common" />
-		<text
-			key="railway:signal:level:ref"
-			text="Network ID"
-			fr.text="Identifiant Réseau"
-			length="7" />
-	</chunk>
-
-	<!-- Route Indicators -->
+	<!-- Route Indicators (shown at the signal) -->
 	<chunk id="cat_route">
 		<reference ref="base_common" />
 		<text
@@ -340,7 +330,7 @@
 			length="7" />
 	</chunk>
 
-	<!-- Route Distant Indicators (form varies) -->
+	<!-- Distant Route Indicators (form varies) -->
 	<chunk id="cat_route_distant">
 		<reference ref="base_common" />
 		<text
@@ -3970,7 +3960,7 @@
 
 					<link wiki="OpenRailwayMap/Tagging_in_France#R_sign" />
 				</item>
-				
+
 				<separator />
 
 				<!-- Speed Marker -->
@@ -6109,42 +6099,51 @@
 				<link wiki="OpenRailwayMap/Tagging_in_France#Tableau_Indicateur_de_Direction_à_Distance" />
 			</item>
 
-			<!-- TLD -->
+			<!-- TIND surface -->
 			<item
-				name="TLD"
-				fr.name="TLD"
+				name="TIND Surface"
+				fr.name="TIND Surface"
 				type="node"
-				icon="icons/boxes/TLD_double.svg">
+				icon="icons/boxes/TIND_surface.svg">
 				<label
-					text="Tableau Lumineux de Direction (TLD)"
-					fr.text="Tableau Lumineux de Direction (TLD)" />
+					text="Tableau Indicateur de Niveau à Distance (TIND) - surface"
+					fr.text="Tableau Indicateur de Niveau à Distance (TIND) - surface" />
 				<space />
-				<key key="railway:signal:route" value="FR:TLD" />
-				<key key="railway:signal:route:form" value="light" />
-				<reference ref="cat_route" />
-				<combo
-					key="railway:signal:route:shape"
-					text="Light box type"
-					fr.text="Type de caisson"
-					editable="false"
-					values_sort="false">
-					<list_entry
-						value=""
-						display_value="Double"
-						fr.display_value="Double"
-						icon="icons/boxes/TLD_double.svg" icon_size="24"/>
-					<list_entry
-						value="wide"
-						display_value="Wide"
-						fr.display_value="Large"
-						icon="icons/boxes/TLD_wide.svg" icon_size="24"/>
-				</combo>
+				<key key="railway:signal:route_distant" value="FR:level_indicator" />
+				<key key="railway:signal:route_distant:surface" value="FR:TIND" />
+				<key key="railway:signal:route_distant:surface:form" value="light" />
+				<reference ref="base_common" />
 				<text
-					key="railway:signal:route:caption"
-					text="Board caption"
-					fr.text="Libellé du tableau" />
-				<link wiki="OpenRailwayMap/Tagging_in_France#Tableau_Lumineux_de_Direction" />
+					key="railway:signal:route_distant:surface:ref"
+					text="Network ID"
+					fr.text="Identifiant Réseau"
+					length="7" />
+				<link wiki="OpenRailwayMap/Tagging_in_France#Tableau_Indicateur_de_Niveau_à_Distance" />
 			</item>
+
+			<!-- TIND underground -->
+			<item
+				name="TIND Underground"
+				fr.name="TIND Souterrain"
+				type="node"
+				icon="icons/boxes/TIND_underground.svg">
+				<label
+					text="Tableau Indicateur de Niveau à Distance (TIND) - underground"
+					fr.text="Tableau Indicateur de Niveau à Distance (TIND) - souterrain" />
+				<space />
+				<key key="railway:signal:route_distant" value="FR:level_indicator" />
+				<key key="railway:signal:route_distant:underground" value="FR:TIND" />
+				<key key="railway:signal:route_distant:underground:form" value="light" />
+				<reference ref="base_common" />
+				<text
+					key="railway:signal:route_distant:underground:ref"
+					text="Network ID"
+					fr.text="Identifiant Réseau"
+					length="7" />
+				<link wiki="OpenRailwayMap/Tagging_in_France#Tableau_Indicateur_de_Niveau_à_Distance" />
+			</item>
+
+			<separator />
 
 			<!-- ID -->
 			<item
@@ -6182,6 +6181,59 @@
 						fr.display_value="5 Directions" />
 				</combo>
 				<link wiki="OpenRailwayMap/Tagging_in_France#Indicateur_de_Direction" />
+			</item>
+
+			<!-- TLD -->
+			<item
+				name="TLD"
+				fr.name="TLD"
+				type="node"
+				icon="icons/boxes/TLD_double.svg">
+				<label
+					text="Tableau Lumineux de Direction (TLD)"
+					fr.text="Tableau Lumineux de Direction (TLD)" />
+				<space />
+				<key key="railway:signal:route" value="FR:TLD" />
+				<key key="railway:signal:route:form" value="light" />
+				<reference ref="cat_route" />
+				<combo
+					key="railway:signal:route:shape"
+					text="Light box type"
+					fr.text="Type de caisson"
+					editable="false"
+					values_sort="false">
+					<list_entry
+						value=""
+						display_value="Double"
+						fr.display_value="Double"
+						icon="icons/boxes/TLD_double.svg" icon_size="24"/>
+					<list_entry
+						value="wide"
+						display_value="Wide"
+						fr.display_value="Large"
+						icon="icons/boxes/TLD_wide.svg" icon_size="24"/>
+				</combo>
+				<text
+					key="railway:signal:route:caption"
+					text="Board caption"
+					fr.text="Libellé du tableau" />
+				<link wiki="OpenRailwayMap/Tagging_in_France#Tableau_Lumineux_de_Direction" />
+			</item>
+
+			<!-- B board -->
+			<item
+				name="B Board"
+				fr.name="Tableau B"
+				type="node"
+				icon="icons/boxes/B.svg">
+				<label
+					text="B board (suburban)"
+					fr.text="Tableau B (banlieue)" />
+				<space />
+				<key key="railway:signal:route" value="FR:B" />
+				<key key="railway:signal:route:form" value="light" />
+				<reference ref="cat_route" />
+				<link wiki="OpenRailwayMap/Tagging_in_France#B_board" />
 			</item>
 
 			<separator />
@@ -6244,78 +6296,6 @@
 			</item>
 
 		</group>
-
-		<!-- Level Indicators -->
-		<group
-			name="Level Indicators"
-			fr.name="Indicateurs de Niveau"
-			icon="icons/boxes/TIND_surface.svg">
-
-			<!-- TIND surface -->
-			<item
-				name="TIND Surface"
-				fr.name="TIND Surface"
-				type="node"
-				icon="icons/boxes/TIND_surface.svg">
-				<label
-					text="Tableau Indicateur de Niveau à Distance (TIND) - surface"
-					fr.text="Tableau Indicateur de Niveau à Distance (TIND) - surface" />
-				<space />
-				<key key="railway:signal:level_distant" value="FR:level_indicator" />
-				<key key="railway:signal:level_distant:surface" value="FR:TIND" />
-				<key key="railway:signal:level_distant:surface:form" value="light" />
-				<reference ref="base_common" />
-				<text
-					key="railway:signal:level_distant:surface:ref"
-					text="Network ID"
-					fr.text="Identifiant Réseau"
-					length="7" />
-				<link wiki="OpenRailwayMap/Tagging_in_France#Tableau_Indicateur_de_Niveau_à_Distance" />
-			</item>
-
-			<!-- TIND underground -->
-			<item
-				name="TIND Underground"
-				fr.name="TIND Souterrain"
-				type="node"
-				icon="icons/boxes/TIND_underground.svg">
-				<label
-					text="Tableau Indicateur de Niveau à Distance (TIND) - underground"
-					fr.text="Tableau Indicateur de Niveau à Distance (TIND) - souterrain" />
-				<space />
-				<key key="railway:signal:level_distant" value="FR:level_indicator" />
-				<key key="railway:signal:level_distant:underground" value="FR:TIND" />
-				<key key="railway:signal:level_distant:underground:form" value="light" />
-				<reference ref="base_common" />
-				<text
-					key="railway:signal:level_distant:underground:ref"
-					text="Network ID"
-					fr.text="Identifiant Réseau"
-					length="7" />
-				<link wiki="OpenRailwayMap/Tagging_in_France#Tableau_Indicateur_de_Niveau_à_Distance" />
-			</item>
-
-			<separator />
-
-			<!-- B board -->
-			<item
-				name="B Board"
-				fr.name="Tableau B"
-				type="node"
-				icon="icons/boxes/B.svg">
-				<label
-					text="B board (suburban)"
-					fr.text="Tableau B (banlieue)" />
-				<space />
-				<key key="railway:signal:level" value="FR:B" />
-				<key key="railway:signal:level:form" value="light" />
-				<reference ref="cat_level" />
-				<link wiki="OpenRailwayMap/Tagging_in_France#B_board" />
-			</item>
-
-		</group>
-
-		<separator />
 
 		<!-- Wrong-Road Signalling (ICS) -->
 		<group
