@@ -1,9 +1,9 @@
 ﻿{{!--
 Wiki page: OpenRailwayMap/Tagging_in_France
-Last edited: 2026-11-30 19:56:27 UTC
+Last edited: 2026-12-02 04:48:22 UTC
 Last editor: Noeld
-Last edit comment: /* Level indicators */ minor description revision
-Backup date: 2026-11-30 19:58:38 UTC
+Last edit comment: /* Route indicators */ update description
+Backup date: 2026-12-02 04:49:21 UTC
 Source URL: https://wiki.openstreetmap.org/wiki/OpenRailwayMap/Tagging_in_France
 --}}
 
@@ -586,17 +586,16 @@ Optional tag:
 
 = Route indicators =
 
-Route information may be provided by an '''Indicateur de Direction''' (ID), a '''Tableau Lumineux de Direction''' (TLD), or a '''Tableau Indicateur de Direction à Distance''' (TIDD).
+Route information may be provided in advance by distant route indicators ({{TagKey|railway:signal:route_distant}}) or displayed at signals controlling the route ({{TagKey|railway:signal:route}}), typically at the [[#Carré|Carré]] protecting it.
 
 == Tableau Indicateur de Direction à Distance ==
-The '''Tableau Indicateur de Direction à Distance''' (TIDD) provides advance indication of the route at certain geographical junctions. It indicates whether the next facing point is set to the left or right.
 
-The TIDD is extinguished when the protecting [[#Carré|Carré]] is closed.
+The '''Tableau Indicateur de Direction à Distance''' (TIDD) provides advance indication of the selected route at certain geographical junctions, indicating whether it corresponds to the first or second direction from the left.
 
 <gallery>
 File:TIDD_gauche.svg|First direction aspect ({{TagValue|railway:signal:route_distant:states|left}})
 File:TIDD_droit.svg|Second direction aspect ({{TagValue|railway:signal:route_distant:states|right}})
-File:Caisson double éteint.svg|Double light box normally unlit ({{TagValue|railway:signal:route_distant:states|off}})
+File:Caisson double éteint.svg|Unlit double light box ({{TagValue|railway:signal:route_distant:states|off}})
 </gallery>
 
 * {{Tag|railway:signal:route_distant|FR:TIDD}}
@@ -606,8 +605,33 @@ Optional states (for rendering only):
 
 * {{Tag|railway:signal:route_distant:states||({{TagValue|railway:signal:route_distant:states|left}}/{{TagValue|railway:signal:route_distant:states|right}}/{{TagValue|railway:signal:route_distant:states|off}})}}
 
+== Tableau Indicateur de Niveau à Distance ==
+
+The '''Tableau Indicateur de Niveau à Distance''' (TIND) indicates whether a route leads to the surface or underground. It is used where routes pass through structures with significant level differences that can only be accessed by designated rolling stock, such as underground stations.
+
+It displays one branch of a white, sideways Y-shaped symbol on a black background: the upper branch indicates the surface, while the lower branch indicates an underground route. Its light boxes may be grouped together or installed separately.
+
+<gallery>
+File:TIND (surface).svg|TIND indicating a route to the [[Key:railway:signal:route_distant:surface|surface]]
+File:TIND (souterrain).svg|TIND indicating a route [[Key:railway:signal:route_distant:underground|underground]]
+File:TIND (éteint).svg|Unlit TIND
+</gallery>
+
+=== Route to the surface ===
+
+* {{Tag|railway:signal:route_distant|FR:level_indicator}}
+* {{Tag|railway:signal:route_distant:surface|FR:TIND}}
+* {{Tag|railway:signal:route_distant:surface:form|light}}
+
+=== Route underground ===
+
+* {{Tag|railway:signal:route_distant|FR:level_indicator}}
+* {{Tag|railway:signal:route_distant:underground|FR:TIND}}
+* {{Tag|railway:signal:route_distant:underground:form|light}}
+
 == Indicateur de Direction ==
-An '''Indicateur de Direction''' (ID) is typically grouped with the [[#Carré|Carré]] protecting the facing point(s) and marks the selected route.
+
+An '''Indicateur de Direction''' (ID) identifies the geographical route selected at a junction. The number of illuminated white lights indicates the route's order among the available directions, counted from the left.
 
 <gallery>
 File:Indicateur_de_Direction_(ID2).svg|ID (up to 3 directions)
@@ -619,9 +643,10 @@ File:Indicateur_de_Direction_(ID4).svg|ID (up to 5 directions)
 * {{Tag|railway:signal:route:states||({{TagValue|railway:signal:route:states|FR:ID1}}/{{TagValue|railway:signal:route:states|FR:ID2}}/{{TagValue|railway:signal:route:states|FR:ID3}}/{{TagValue|railway:signal:route:states|FR:ID4}}/{{TagValue|railway:signal:route:states|FR:ID5}})}}
 
 == Tableau Lumineux de Direction ==
+
 A '''Tableau Lumineux de Direction''' (TLD) displays route information using illuminated text or abbreviations. It can indicate destinations, identify particular tracks or, where appropriate, show geographical directions.
 
-TLDs are normally grouped with the signals controlling the relevant routes. Due to their limited visibility at distance, their use is restricted to routes approached at speeds of 60 km/h or less. An ID is used when this condition is not met. An ID is also generally preferred when a junction offers more than two geographical directions.
+Due to their limited visibility at distance, TLDs are restricted to routes approached at speeds of 60 km/h or less. An ID is preferred when this condition is not met or when a junction offers more than two geographical directions.
 
 <gallery>
 File:TLD_box.svg|Wide light box ({{TagValue|railway:signal:route:shape|wide}})
@@ -634,6 +659,17 @@ File:TLD_V2_box.svg|Double light box (default)
 Optional tags:
 * {{Tag|railway:signal:route:shape|wide}} (''double'' by default)
 * {{Tag|railway:signal:route:caption|}} (information shown when the signal is lit, e.g. ''Dax'')
+
+== B board ==
+
+The '''B board''' repeats the level indication provided by the [[#Tableau_Indicateur_de_Niveau_à_Distance|TIND]]. For routes to underground stations on suburban lines, it displays a white letter '''B''' on a black background. The letter stands for ''banlieue'' (suburban service).
+
+<gallery>
+File:Tableau B (TI66).svg|B lightbox
+</gallery>
+
+* {{Tag|railway:signal:route|FR:B}}
+* {{Tag|railway:signal:route:form|light}}
 
 = Track information =
 
@@ -660,45 +696,6 @@ File:Pancarte nom de voie.svg|Track indicator sign
 
 Optional tags:
 * {{Tag|railway:signal:route_info:caption|}} (text as shown on the sign, e.g. ''Voie MV2'')
-
-= Level indicators =
-
-Level indicators identify routes leading to different levels, particularly routes to underground stations that can only be accessed by designated rolling stock.
-
-== Tableau Indicateur de Niveau à Distance ==
-
-The '''Tableau Indicateur de Niveau à Distance''' (TIND) is installed at distant signals and indicates whether the route ahead leads to the surface or underground. Its lightboxes can be grouped together or installed separately.
-
-Each lightbox displays one of the two branches of a white, sideways Y-shaped symbol on a black background: the upper branch indicates a route to the surface, while the lower branch indicates a route underground.
-
-<gallery>
-File:TIND (surface).svg|TIND indicating a route to the [[Key:railway:signal:level_distant:surface|surface]]
-File:TIND (souterrain).svg|TIND indicating a route [[Key:railway:signal:level_distant:underground|underground]]
-File:TIND (éteint).svg|Unlit TIND
-</gallery>
-
-=== Route to the surface ===
-
-* {{Tag|railway:signal:level_distant|FR:level_indicator}}
-* {{Tag|railway:signal:level_distant:surface|FR:TIND}}
-* {{Tag|railway:signal:level_distant:surface:form|light}}
-
-=== Route underground ===
-
-* {{Tag|railway:signal:level_distant|FR:level_indicator}}
-* {{Tag|railway:signal:level_distant:underground|FR:TIND}}
-* {{Tag|railway:signal:level_distant:underground:form|light}}
-
-== B board ==
-
-The '''B board''' is a reminder board placed at the protecting [[#Carré|Carré]]. It repeats the level indication shown by the [[#Tableau_Indicateur_de_Niveau_à_Distance|TIND]]. For routes to underground stations on suburban lines, it displays a white letter '''B''' on a black background. The letter stands for ''banlieue'' (suburban service).
-
-<gallery>
-File:Tableau B (TI66).svg|B lightbox
-</gallery>
-
-* {{Tag|railway:signal:level|FR:B}}
-* {{Tag|railway:signal:level:form|light}}
 
 =Wrong-road signalling=
 These boards are used on double-track sections equipped with wrong-road signalling installations, also known in French as '''Installations Permanentes de ContreSens''' (IPCS).
